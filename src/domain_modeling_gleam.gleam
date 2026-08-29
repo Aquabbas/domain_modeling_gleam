@@ -7,7 +7,10 @@
 //// -----------------------------------------------
 
 import gleam/io
+import gleam_community/ansi
 
 pub fn main() -> Nil {
-  io.println("Hello from domain_modeling_gleam!")
+  let greeting = "Domain " <> ansi.bg_bright_magenta("Modeling") <> "in Gleam"
+
+  greeting |> ansi.bg_blue |> io.println
 }
